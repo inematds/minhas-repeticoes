@@ -109,7 +109,7 @@
   .bars .t{background:var(--line);border-radius:6px;height:14px;overflow:hidden}
   .bars .t i{display:block;height:100%;min-width:3px;background:var(--amb)}
   .bars b{font-family:Sora}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <link href="https://inematds.github.io/minhas-repeticoes/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/minhas-repeticoes/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/minhas-repeticoes/guia/es/" hreflang="es" rel="alternate"/></head>
 <body>
 <nav><div class="wrap">
@@ -147,7 +147,7 @@
 </div>
 </header>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">In short</span>
+<span class="kicker chip">What this kit is for</span>
 <p>People who work with AI agents ask for the same things many times and don't notice, because each time feels like the first. Minhas repetições is a free kit that reads the Claude Code and Codex history stored on your computer and shows what you repeat most. For each repetition, it tells you whether it’s worth turning into a shortcut (a short text you paste with a trigger), a skill (a step-by-step procedure the agent follows), or whether it’s just a response like "yes." To use it, all you need is Python 3: it doesn’t call an API, and nothing leaves your machine.</p>
 <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="The kit reads the history, finds repetitions, generates shortcuts and skill drafts, and measures model, effort, limits, and long turns" loading="lazy" src="../assets/banner-grade-en.jpg" style="width:100%;display:block"/></figure>
 </div></section>
@@ -231,6 +231,53 @@
 <span>relatorio.html + shortcuts + skill drafts</span>
 </div>
 </div></section>
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide and the kit are free, and generating the report doesn't use AI or charge per use. All you need is Python 3 and the Claude Code or Codex history on your computer. If you ask the agent for help creating shortcuts and skills, that uses your plan's limit: check the price on the official site.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>Optional: with the kit's skill, Claude Code runs the program, explains the result, and helps create shortcuts and skills. That uses your plan's limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>Python reads the history, groups the repeated requests, and generates the report, the shortcuts, and the skill drafts. All on your computer, without using AI.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Read the history and generate the report</td><td data-l="Who does it">⚙️ Python program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Review the report and choose what's worth changing</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Turn on the shortcuts in Espanso or another text expander</td><td data-l="Who does it">🙋 you</td><td data-l="What it uses">nothing in the kit</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+<tr><td data-l="Step">Create shortcuts and skills with the agent's help (optional)</td><td data-l="Who does it">🧠 Claude Code, with the kit's skill</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Measure again after 30 days</td><td data-l="Who does it">⚙️ Python program</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">doesn't use a model</td></tr>
+</table></div>
+<p class="cu-n">The models that appear in the report are the ones you've already used: the program only counts, it doesn't call any of them.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you find out what you repeat most in your requests to Claude Code and Codex and turn those repetitions into shortcuts and skills. You get everything in the list below. It's free, needs Python 3, and runs on your computer without calling an API; the reports contain snippets of your own text, so keep them to yourself.</p>
+<div class="duas">
+<div class="bloco">
+<h3>What the program does</h3>
+<ul class="lista sim">
+<li><div><strong>Repetition reader</strong><span>reads the history from the last 30 days, groups similar requests, and flags anything that showed up 3 times or more.</span></div></li>
+<li><div><strong>Report with charts</strong><span>shows in your browser what you repeat most, the models used, the effort, the limits you hit, and the long turns.</span></div></li>
+<li><div><strong>Shortcuts to paste</strong><span>lists each short repeated request with a suggested trigger, as plain text and in the format used by Espanso (a program that pastes text).</span></div></li>
+<li><div><strong>Skill drafts</strong><span>gathers up to 3 examples of each long repeated request and leaves the steps blank for you to write.</span></div></li>
+<li><div><strong>Numbers-only summary</strong><span>stores the counts without any text from your requests, so you can compare one month with another.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Skill for Claude Code (in Portuguese)</strong><span>guides the agent to run the kit, summarize the result, and build shortcuts and skills with you, asking for your OK.</span></div></li>
+<li><div><strong>12 usage tips (in Portuguese)</strong><span>explains when to create a shortcut, a skill, or nothing, and how to choose model, effort, and review.</span></div></li>
+<li><div><strong>Example with made-up data</strong><span>shows what the full result looks like before you run the kit on your own history.</span></div></li>
+<li><div><strong>Numbers from real use</strong><span>provides the 30-day counts from a production machine, without any text from the requests.</span></div></li>
+<li><div><strong>Automated tests</strong><span>checks, with 15 tests and a made-up history, whether the program works on your computer.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
 <section id="pre"><div class="wrap">
 <span class="chip">Prerequisites</span>
 <h2>What you need</h2>

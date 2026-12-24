@@ -23,6 +23,33 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/minhas-repe
 
 No te das cuenta de lo que repites porque cada vez parece la primera. En una máquina de producción real, en 30 días: **2.287 solicitudes escritas, 12,6% repetidas**, y la frase más frecuente, «cuál es la situación», apareció **68 veces**. Ese mismo mes, los robots hicieron 13.505 turnos, casi 6 por cada solicitud escrita. Estas cifras están en `exemplos/numeros-maquina-inema-30dias.json`, que solo contiene cantidades, sin ningún texto.
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y generar el informe no gasta IA ni cobra por uso. Solo necesitas Python 3 y el historial de Claude Code o de Codex en tu computadora. Si le pides ayuda al agente para crear atajos y skills, eso gasta el límite de tu plan: consulta el precio en el sitio oficial.
+
+- **🧠 IA:** Opcional: con la skill del kit, Claude Code ejecuta el programa, explica el resultado y ayuda a crear atajos y skills. Eso gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** Python lee el historial, agrupa los pedidos repetidos y genera el informe, los atajos y los borradores de skill. Todo en tu computadora, sin gastar IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a descubrir qué repites más en tus pedidos a Claude Code y Codex y a convertir esas repeticiones en atajos y skills. Para eso, recibes lo siguiente:
+
+**Qué hace el programa**
+
+- **[Lector de repeticiones](repeticoes.py)**: lee el historial de los últimos 30 días, agrupa los pedidos parecidos y señala lo que apareció 3 veces o más.
+- **[Informe con gráficos](exemplos/relatorio-inventado/relatorio.html)**: muestra en el navegador qué repites más, los modelos usados, el esfuerzo, los límites alcanzados y los turnos largos.
+- **[Atajos para pegar](exemplos/relatorio-inventado/atalhos-espanso.yml)**: trae cada pedido corto repetido con un disparador sugerido, en texto y en el formato de Espanso (programa que pega textos).
+- **[Borradores de skill](exemplos/relatorio-inventado/skills-rascunho)**: reúne hasta 3 ejemplos de cada pedido largo repetido y deja los pasos en blanco para que tú los escribas.
+- **[Resumen solo con números](exemplos/relatorio-inventado/numeros.json)**: guarda los conteos sin ningún texto de tus pedidos, para comparar un mes con otro.
+
+**Qué viene incluido**
+
+- **[Skill para Claude Code (en portugués)](skill/minhas-repeticoes/SKILL.md)**: orienta al agente para ejecutar el kit, resumir el resultado y armar atajos y skills contigo, pidiendo tu OK.
+- **[12 consejos de uso (en portugués)](DICAS.md)**: explica cuándo crear un atajo, una skill o nada, y cómo elegir modelo, esfuerzo y revisión.
+- **[Ejemplo con datos inventados](exemplos/relatorio-inventado)**: muestra cómo queda el resultado completo antes de que ejecutes el kit en tu historial.
+- **[Números de un uso real](exemplos/numeros-maquina-inema-30dias.json)**: trae los conteos de 30 días de una máquina de producción, sin ningún texto de los pedidos.
+- **[Pruebas automáticas](testes)**: verifica, con 15 pruebas y un historial inventado, si el programa funciona en tu computadora.
+
 ## El proceso, de principio a fin
 
 | # | Paso | Comando | Quién |

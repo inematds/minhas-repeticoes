@@ -27,6 +27,33 @@ pedidos digitados, 12,6% repetidos**, e o campeão, "qual a situação", aparece
 fizeram 13.505 turnos, quase 6 para cada pedido digitado. Esses números estão em
 `exemplos/numeros-maquina-inema-30dias.json`, que só tem contagens, sem nenhum texto.
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e gerar o relatório não gasta IA nem cobra por uso. Você só precisa do Python 3 e do histórico do Claude Code ou do Codex no computador. Se pedir ajuda ao agente para criar atalhos e skills, isso gasta o limite do seu plano: confira o preço no site oficial.
+
+- **🧠 IA:** Opcional: com a skill do kit, o Claude Code roda o programa, explica o resultado e ajuda a criar atalhos e skills. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O Python lê o histórico, agrupa os pedidos repetidos e gera o relatório, os atalhos e os rascunhos de skill. Tudo no seu computador, sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você descobrir o que mais repete nos pedidos ao Claude Code e ao Codex e transformar essas repetições em atalhos e skills. Para isso, você recebe:
+
+**O que o programa faz**
+
+- **[Leitor de repetições](repeticoes.py)**: lê o histórico dos últimos 30 dias, junta os pedidos parecidos e aponta o que apareceu 3 vezes ou mais.
+- **[Relatório com gráficos](exemplos/relatorio-inventado/relatorio.html)**: mostra no navegador o que você mais repete, os modelos usados, o esforço, os limites batidos e os turnos longos.
+- **[Atalhos para colar](exemplos/relatorio-inventado/atalhos-espanso.yml)**: traz cada pedido curto repetido com um gatilho sugerido, em texto e no formato do Espanso (programa que cola textos).
+- **[Rascunhos de skill](exemplos/relatorio-inventado/skills-rascunho)**: reúne até 3 exemplos de cada pedido longo repetido e deixa os passos em branco para você escrever.
+- **[Resumo só com números](exemplos/relatorio-inventado/numeros.json)**: guarda as contagens sem nenhum texto dos seus pedidos, para comparar um mês com o outro.
+
+**O que vem junto**
+
+- **[Skill para o Claude Code](skill/minhas-repeticoes/SKILL.md)**: orienta o agente a rodar o kit, resumir o resultado e montar atalhos e skills com você, pedindo seu OK.
+- **[12 dicas de uso](DICAS.md)**: explica quando criar atalho, skill ou nada, e como escolher modelo, esforço e revisão.
+- **[Exemplo com dados inventados](exemplos/relatorio-inventado)**: mostra como fica o resultado completo antes de você rodar o kit no seu histórico.
+- **[Números de um uso real](exemplos/numeros-maquina-inema-30dias.json)**: traz as contagens de 30 dias de uma máquina de produção, sem nenhum texto dos pedidos.
+- **[Testes automáticos](testes)**: confere, com 15 testes e um histórico inventado, se o programa funciona no seu computador.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando | Quem |

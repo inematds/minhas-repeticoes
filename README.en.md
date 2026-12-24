@@ -25,6 +25,33 @@ You don’t notice what you repeat because each time feels like the first. On a 
 typed requests, 12.6% repeated**, and the most common one, “what’s the status,” appeared **68 times**. In that same month, the agents ran 13,505 turns, almost 6 for every typed request. These numbers are in
 `exemplos/numeros-maquina-inema-30dias.json`, which contains counts only, with no text.
 
+## How much it costs
+
+The guide and the kit are free, and generating the report doesn't use AI or charge per use. All you need is Python 3 and the Claude Code or Codex history on your computer. If you ask the agent for help creating shortcuts and skills, that uses your plan's limit: check the price on the official site.
+
+- **🧠 AI:** Optional: with the kit's skill, Claude Code runs the program, explains the result, and helps create shortcuts and skills. That uses your plan's limit.
+- **⚙️ Software, no AI:** Python reads the history, groups the repeated requests, and generates the report, the shortcuts, and the skill drafts. All on your computer, without using AI.
+
+## What’s in the kit
+
+This kit helps you find out what you repeat most in your requests to Claude Code and Codex and turn those repetitions into shortcuts and skills. Here’s what you get:
+
+**What the program does**
+
+- **[Repetition reader](repeticoes.py)**: reads the history from the last 30 days, groups similar requests, and flags anything that showed up 3 times or more.
+- **[Report with charts](exemplos/relatorio-inventado/relatorio.html)**: shows in your browser what you repeat most, the models used, the effort, the limits you hit, and the long turns.
+- **[Shortcuts to paste](exemplos/relatorio-inventado/atalhos-espanso.yml)**: lists each short repeated request with a suggested trigger, as plain text and in the format used by Espanso (a program that pastes text).
+- **[Skill drafts](exemplos/relatorio-inventado/skills-rascunho)**: gathers up to 3 examples of each long repeated request and leaves the steps blank for you to write.
+- **[Numbers-only summary](exemplos/relatorio-inventado/numeros.json)**: stores the counts without any text from your requests, so you can compare one month with another.
+
+**What comes with it**
+
+- **[Skill for Claude Code (in Portuguese)](skill/minhas-repeticoes/SKILL.md)**: guides the agent to run the kit, summarize the result, and build shortcuts and skills with you, asking for your OK.
+- **[12 usage tips (in Portuguese)](DICAS.md)**: explains when to create a shortcut, a skill, or nothing, and how to choose model, effort, and review.
+- **[Example with made-up data](exemplos/relatorio-inventado)**: shows what the full result looks like before you run the kit on your own history.
+- **[Numbers from real use](exemplos/numeros-maquina-inema-30dias.json)**: provides the 30-day counts from a production machine, without any text from the requests.
+- **[Automated tests](testes)**: checks, with 15 tests and a made-up history, whether the program works on your computer.
+
 ## The process, from start to finish
 
 | # | Step | Command | Who |
